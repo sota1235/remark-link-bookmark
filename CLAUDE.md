@@ -34,6 +34,7 @@ pnpm watch
 - パッケージマネージャ: **pnpm**（npmではない）
 - Node.js バージョン: `.node-version` で管理（22.16.0）
 - テストフレームワーク: **Vitest**
+- リンタ: **oxlint**（`.oxlintrc.json`）、フォーマッタ: **oxfmt**（`.oxfmtrc.json`）
 - テストはスナップショットテスト（`src/snapshots/output.md`）を使用
 
 ## アーキテクチャ

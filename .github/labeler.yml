@@ -8,6 +8,7 @@ skip-changelog:
           - '!pnpm-lock.yaml'
           - '!tsconfig.json'
           - '!tsconfig.publish.json'
-          - '!eslint.config.mjs'
+          - '!.oxlintrc.json'
+          - '!.oxfmtrc.json'
           - '!.gitignore'
           - '!LICENSE.txt'
