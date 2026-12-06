@@ -5,12 +5,12 @@
 src/
 aqua.yaml
 aqua-checksums.json
-eslint.config.mjs
+.oxlintrc.json
 .gitignore
 .node-version
 .npmignore
 .npmrc
-.prettierrc.cjs
+.oxfmtrc.json
 pnpm-lock.yaml
 renovate.json
 tsconfig.json

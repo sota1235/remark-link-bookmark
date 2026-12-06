@@ -14,32 +14,29 @@
     "dompurify": "3.5.0",
     "jsdom": "31.0.1",
     "open-graph-scraper": "6.13.0",
-    "typescript": "^6.0.0",
+    "typescript": "^7.0.2",
     "unified": "11.0.5",
     "unist-util-visit": "5.2.0"
   },
   "devDependencies": {
-    "@sota1235/eslint-config": "5.0.5",
     "@types/debug": "4.1.13",
     "@types/jsdom": "30.0.0",
     "@types/node": "26",
-    "eslint": "10.15.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.2",
-    "prettier": "3.10.1",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "remark": "15.0.1",
-    "typescript-eslint": "8.74.0",
     "vitest": "^5.0.0"
   },
   "scripts": {
     "build": "tsc -p ./tsconfig.publish.json",
     "build:publish": "tsc -p ./tsconfig.publish.json",
     "watch": "tsc -p ./tsconfig.publish.json --watch",
-    "fix": "npm run prettier && npm run eslint:fix",
-    "lint": "npm run eslint",
-    "eslint": "eslint 'src/**/*.ts'",
-    "eslint:fix": "npm run eslint --fix",
-    "prettier": "prettier './src/**/*.ts' --write",
+    "fix": "pnpm run format && pnpm run lint:fix",
+    "lint": "oxlint src && oxfmt --check 'src/**/*.ts'",
+    "lint:fix": "oxlint src --fix",
+    "format": "oxfmt 'src/**/*.ts'",
     "test": "vitest",
     "test:ci": "vitest",
     "update-checksum": "aqua update-checksum -prune",
@@ -56,7 +53,8 @@
   },
   "lint-staged": {
     "*.ts": [
-      "npm run fix"
+      "oxfmt --no-error-on-unmatched-pattern",
+      "oxlint --fix"
     ]
   },
   "packageManager": "pnpm@12.23.0"
