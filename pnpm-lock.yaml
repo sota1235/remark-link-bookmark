@@ -201,8 +201,8 @@ importers:
         specifier: 31.0.1
         version: 31.0.1
       open-graph-scraper:
-        specifier: 6.13.0
-        version: 6.13.0
+        specifier: 6.14.0
+        version: 6.14.0
       unified:
         specifier: 11.0.5
         version: 11.0.5
@@ -1258,9 +1258,9 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  open-graph-scraper@6.13.0:
-    resolution: {integrity: sha512-b9/HlkMMQDnw9kiKr5BfWUBwTfAzCP/fEyhhOlwB9JH0aeiYMqYYsSLt/NeG2oeDGbFoDK86UuDNtJss+U5hcw==}
-    engines: {node: '>=20.0.0'}
+  open-graph-scraper@6.14.0:
+    resolution: {integrity: sha512-T9IIzx9zDAxEiRNh74Bu5+4WUYhDUs0jj438TkBYonMIRIABPf8ukoHsRlWdScdt73srGXHeeB3Alzk11AqELA==}
+    engines: {node: '>=22.19.0'}
 
   oxfmt@0.81.0:
     resolution: {integrity: sha512-EIuSGUDB9hoHgppuQzTKI3DI1UJzPFTUrf3GGPqSef1tbdY1UNHsy240cOsPDxHFdvW6PJLr3WHS2RG1qvnd8Q==}
@@ -1411,6 +1411,10 @@ packages:
 
   undici@8.13.0:
     resolution: {integrity: sha512-mxbeyRlRhHUTWE1zf/FwDOXTKMhE1vMQRz/o2oOir/5fIWsB79TeZrByMkj019EdDuxPg03jprCjFLxLkmxTCQ==}
+    engines: {node: '>=22.19.0'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   unified@11.0.5:
@@ -2365,12 +2369,12 @@ snapshots:
 
   obug@3.0.0: {}
 
-  open-graph-scraper@6.13.0:
+  open-graph-scraper@6.14.0:
     dependencies:
       chardet: 2.2.0
       cheerio: 1.2.0
       iconv-lite: 0.7.3
-      undici: 7.30.2
+      undici: 8.14.1
 
   oxfmt@0.81.0:
     dependencies:
@@ -2581,6 +2585,8 @@ snapshots:
   undici@7.30.2: {}
 
   undici@8.13.0: {}
+
+  undici@8.14.1: {}
 
   unified@11.0.5:
     dependencies:
