@@ -1,5 +1,7 @@
 # Changelog
 
+## [v0.0.18](https://github.com/sota1235/remark-link-bookmark/compare/v0.0.17...v0.0.18) - 2026-12-12
+
 ## [v0.0.17](https://github.com/sota1235/remark-link-bookmark/compare/v0.0.16...v0.0.17) - 2026-12-06
 
 ### Dependencies
