@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.18](https://github.com/sota1235/remark-link-bookmark/compare/v0.0.17...v0.0.18) - 2026-12-19
+
+### Dependencies
+- chore(deps): update dependency open-graph-scraper to v6.14.0 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/682
+- chore(deps): update dependency open-graph-scraper to v6.14.1 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/698
+
 ## [v0.0.17](https://github.com/sota1235/remark-link-bookmark/compare/v0.0.16...v0.0.17) - 2026-12-06
 
 ### Dependencies
