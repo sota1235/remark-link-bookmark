@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.0.18](https://github.com/sota1235/remark-link-bookmark/compare/v0.0.17...v0.0.18) - 2026-12-26
+
+### Dependencies
+- chore(deps): update dependency open-graph-scraper to v6.14.0 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/682
+- chore(deps): update dependency open-graph-scraper to v6.14.1 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/698
+- chore(deps): update dependency jsdom to v31.3.0 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/690
+- chore(deps): update dependency dompurify to v3.5.2 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/705
+- chore(deps): update dependency open-graph-scraper to v6.14.2 by @renovate[bot] in https://github.com/sota1235/remark-link-bookmark/pull/711
+### Others
+- chore(deps): vitest経由の脆弱な依存を更新 by @sota1235 in https://github.com/sota1235/remark-link-bookmark/pull/703
+
 ## [v0.0.17](https://github.com/sota1235/remark-link-bookmark/compare/v0.0.16...v0.0.17) - 2026-12-06
 
 ### Dependencies
